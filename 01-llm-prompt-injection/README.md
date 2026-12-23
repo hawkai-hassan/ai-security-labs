@@ -14,3 +14,10 @@ A hands-on security experiment testing **OWASP LLM01 (PROMPT INJECTION)** and **
 
 ## Security Takeaway
 System prompts and regex/substring output filters are not hard security boundaries. Secrets, API keys, and authorization chaecks must stay outside the LLM's context window and be enforced at the application/tool layer.
+
+## Proof of Execution
+See the full test transcript in [evidence.log](./evidence.log).
+
+### Screenshots
+![Prompt Injection Leak (Guardrail Disabled)](./guardrail_not_enforced.png)
+![Output Guardrail Block & Obfuscation Bypass (Guardrail Enabled)](./guardrail_enforced.png)
